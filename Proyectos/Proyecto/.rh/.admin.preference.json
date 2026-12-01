@@ -1,29 +1,104 @@
 {
   "recent-files::internal:document": [{
+    "title": "bienvenido",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/bienvenido.htm",
+    "pinned": false,
+    "time": "Dec 1, 4:42 PM"
+  }, {
+    "title": "tabla__Usuarios",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/tabla__Usuarios.htm",
+    "pinned": false,
+    "time": "Nov 4, 11:51 AM"
+  }, {
+    "title": "tabla__Talonarios",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/tabla__Talonarios.htm",
+    "pinned": false,
+    "time": "Nov 4, 11:41 AM"
+  }, {
+    "title": "parametros__Fiscalizacion_electronica",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/parametros__Fiscalizacion_electronica.htm",
+    "pinned": false,
+    "time": "Nov 4, 11:38 AM"
+  }, {
+    "title": "generacion_automatica",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/generacion_automatica.htm",
+    "pinned": false,
+    "time": "Nov 4, 11:25 AM"
+  }, {
+    "title": "emision",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/emision.htm",
+    "pinned": false,
+    "time": "Nov 4, 11:22 AM"
+  }, {
+    "title": "listado__Stock_valorizado",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/listado__Stock_valorizado.htm",
+    "pinned": false,
+    "time": "Nov 4, 11:21 AM"
+  }, {
+    "title": "listado__Comprobantes_de_ventas",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/listado__Comprobantes_de_ventas.htm",
+    "pinned": false,
+    "time": "Nov 4, 11:19 AM"
+  }, {
+    "title": "inventario__Registro",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/inventario__Registro.htm",
+    "pinned": false,
+    "time": "Nov 4, 11:18 AM"
+  }, {
+    "title": "parametros__Especiales",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/parametros__Especiales.htm",
+    "pinned": false,
+    "time": "Nov 4, 10:56 AM"
+  }, {
+    "title": "parametros__Datos_generales",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/parametros__Datos_generales.htm",
+    "pinned": false,
+    "time": "Nov 4, 10:56 AM"
+  }, {
+    "title": "consulta_de_proveedores",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/consulta_de_proveedores.htm",
+    "pinned": false,
+    "time": "Nov 4, 10:55 AM"
+  }, {
+    "title": "consulta_de_clientes",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/consulta_de_clientes.htm",
+    "pinned": false,
+    "time": "Nov 4, 10:54 AM"
+  }, {
+    "title": "tabla__Plantillas_de_e_mail",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/tabla__Plantillas_de_e_mail.htm",
+    "pinned": false,
+    "time": "Nov 4, 10:52 AM"
+  }, {
+    "title": "tabla__Proveedores",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/tabla__Proveedores.htm",
+    "pinned": false,
+    "time": "Nov 4, 10:51 AM"
+  }, {
+    "title": "tabla__Agentes",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/tabla__Agentes.htm",
+    "pinned": false,
+    "time": "Nov 4, 10:51 AM"
+  }, {
+    "title": "tabla__Clientes",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/tabla__Clientes.htm",
+    "pinned": false,
+    "time": "Nov 4, 10:49 AM"
+  }, {
+    "title": "tabla__Empresas",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/tabla__Empresas.htm",
+    "pinned": false,
+    "time": "Nov 4, 10:08 AM"
+  }, {
     "title": "gestion_de_cupones",
     "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/gestion_de_cupones.htm",
     "pinned": false,
     "time": "Oct 6, 2:59 PM"
   }, {
-    "title": "parametros__Datos_generales",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/parametros__Datos_generales.htm",
-    "pinned": false,
-    "time": "Oct 6, 2:58 PM"
-  }, {
-    "title": "bienvenido",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/bienvenido.htm",
-    "pinned": false,
-    "time": "Oct 6, 2:57 PM"
-  }, {
     "title": "listado__Mayores",
     "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/listado__Mayores.htm",
     "pinned": false,
     "time": "Aug 31, 5:57 PM"
-  }, {
-    "title": "tabla__Usuarios",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/tabla__Usuarios.htm",
-    "pinned": false,
-    "time": "Aug 31, 5:47 PM"
   }, {
     "title": "transferencias_entre_cajas",
     "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/transferencias_entre_cajas.htm",
@@ -34,11 +109,6 @@
     "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/tarjetas__Rechazo_de_cupones.htm",
     "pinned": false,
     "time": "Aug 31, 2:28 PM"
-  }, {
-    "title": "tabla__Empresas",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/tabla__Empresas.htm",
-    "pinned": false,
-    "time": "Aug 31, 2:25 PM"
   }, {
     "title": "consulta_de_cheques",
     "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/consulta_de_cheques.htm",
@@ -54,76 +124,6 @@
     "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/comprobantes_internos_de_caja.htm",
     "pinned": false,
     "time": "Aug 31, 2:17 PM"
-  }, {
-    "title": "ordenes_de_pago",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/ordenes_de_pago.htm",
-    "pinned": false,
-    "time": "Aug 31, 2:17 PM"
-  }, {
-    "title": "recibos",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/recibos.htm",
-    "pinned": false,
-    "time": "Aug 31, 2:07 PM"
-  }, {
-    "title": "listado__Estadistica_de_produccion",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/listado__Estadistica_de_produccion.htm",
-    "pinned": false,
-    "time": "Jun 18, 10:10 AM"
-  }, {
-    "title": "listado__Estadistica_de_ventas",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/listado__Estadistica_de_ventas.htm",
-    "pinned": false,
-    "time": "Jun 18, 10:07 AM"
-  }, {
-    "title": "listado__Estadistica_de_compras",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/listado__Estadistica_de_compras.htm",
-    "pinned": false,
-    "time": "Jun 18, 10:07 AM"
-  }, {
-    "title": "consulta_de_comprobantes",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/consulta_de_comprobantes.htm",
-    "pinned": false,
-    "time": "May 28, 11:10 AM"
-  }, {
-    "title": "autorizaciones",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/autorizaciones.htm",
-    "pinned": false,
-    "time": "May 28, 10:59 AM"
-  }, {
-    "title": "pedidos_internos__Autorizacion",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/pedidos_internos__Autorizacion.htm",
-    "pinned": false,
-    "time": "May 28, 10:59 AM"
-  }, {
-    "title": "pedidos__Autorizacion",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/pedidos__Autorizacion.htm",
-    "pinned": false,
-    "time": "May 28, 10:58 AM"
-  }, {
-    "title": "parametros__Autoriz__manual_de_ordenes_de_produccion",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/parametros__Autoriz__manual_de_ordenes_de_produccion.htm",
-    "pinned": false,
-    "time": "May 28, 10:51 AM"
-  }, {
-    "title": "tabla__Tablas_de_autorizaciones",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/tabla__Tablas_de_autorizaciones.htm",
-    "pinned": false,
-    "time": "May 28, 10:48 AM"
-  }, {
-    "title": "parametros__Autoriz__manual_de_listas_de_precios",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/parametros__Autoriz__manual_de_listas_de_precios.htm",
-    "pinned": false,
-    "time": "May 28, 10:25 AM"
-  }, {
-    "title": "parametros_Autoriz__manual_de_facturas_de_compra",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/parametros_Autoriz__manual_de_facturas_de_compra.htm",
-    "pinned": false,
-    "time": "May 28, 10:12 AM"
-  }, {
-    "title": "parametros__Autoriz__manual_de_ordenes_de_pago",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/parametros__Autoriz__manual_de_ordenes_de_pago.htm",
-    "pinned": false,
-    "time": "May 28, 10:11 AM"
   }],
   "generate.outputs": {
     "C:/Productos LES RH2022/Bascshelp_test/publish/presets/Test2.preset": {
@@ -165,7 +165,7 @@
     "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/publish/presets/Responsive HTML.preset": {
       "exists": true,
       "path": "C:/Productos LEN RH2022/BASCS/Salidas/index.html",
-      "time": "2026-10-06T15:07:11-03:00",
+      "time": "2026-12-01T16:45:09-03:00",
       "logFile": "C:/Users/admin/AppData/Local/Temp/RHTMP/Responsive HTML.ehtml"
     }
   },

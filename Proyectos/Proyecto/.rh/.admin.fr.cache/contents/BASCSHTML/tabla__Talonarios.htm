@@ -86,10 +86,15 @@
   
    Tipo
   
-    Se debe seleccionar Bienes, Servicios, Bienes de capital, E-Resguardo u Otros, según el uso al cual está destinado el talonario.
+    Se debe seleccionar Bienes, Servicios, Bienes de capital, E-Resguardo, E-ticket de cobranza, E-Factura de cobranza u Otros, según el uso al cual está destinado el talonario.
     La opción Bienes de capital, no puede seleccionarse si el tipo de comprobante es de liquidación de ventas.
     La opción Otros sólo está habilitada para los comprobantes de exportación.
     La opción E-Resguardo podrá seleccionarse para notas de crédito A de compras y notas de débito autónomas A de compras que requieran fiscalización electrónica de Uruguay. Recordemos que en los talonarios de tipo E-Resguardo sólo se permitirá el ingreso de comprobantes con ítems de tipo servicio impositivo o base imponible, y además ítems textos varios de tipo Nada.
+    Seleccionando fiscalización de Uruguay se podrán seleccionar los tipos: E-Ticket de cobranza y E-Factura de cobranza solo para clientes.
+      La categoría de IVA de los clientes para utilizar un talonario de tipo E-Factura de cobranza debe ser inscripto, no inscripto o monotributista. Caso contrario es necesario utilizar el E-Ticket de cobranza.
+      Los recibos fiscalizados no se pueden eliminar ni anular.
+      Los datos de la fiscalización se pueden observar en la consulta del comprobante recibo.
+       
   
    Contingencia
   
@@ -122,7 +127,8 @@
   
    Exclusivo anticipos
   
-    En el caso que se active este campo, el talonario solo podrá tener como comprobantes habilitados facturas de venta o notas de crédito de devolución.Un talonario de anticipos puede fiscalizarse o no.
+    En el caso que se active este campo, el talonario solo podrá tener como comprobantes habilitados facturas de venta o notas de crédito de devolución.
+      Un talonario de anticipos puede fiscalizarse o no.
   
    Subdiario
   
@@ -156,6 +162,11 @@
     Código de una actividad secundaria de la empresa.
     Será utilizada al exportar los archivos de débitos fiscales y restitución de débitos fiscales, en la apertura de Otros Conceptos del libro de IVA (En el utilitario BCSIvaSimple).
     En caso que el talonario no tenga actividad indicada, se utilizará para los comprobantes del talonario, la actividad principal definida en la empresa.
+  
+   Considerar exclusivamente actividad del talonario
+  
+    En el caso que se active este campo, indica que se considera siempre la actividad del talonario, como única para reportar en la apertura de débito fiscal en el utilitario BCSIVASimple. 
+    Caso contrario, se evaluará de acuerdo a lo definido en la solapa de Actividades de la Empresa.
   
   Reintegro de  I.V.A. a turistas extranjeros
   

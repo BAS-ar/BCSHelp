@@ -127,10 +127,15 @@
   </div>
   <p class="H_Sub-Item_con_imagen_negrita"><img alt="BASCSIMAG\Flecha_opciones.gif" border="0" height="24" src="../assets/images/BASCSIMAG/Flecha_opciones.gif" style="cursor: nwse-resize;" width="24"/> <a class="dropspot" data-rhwidget="DropSpot" data-target="POPUP676906586" href="#"><span data-open-text="true" data-skip-index="true">Tipo</span><span data-close-text="true">Tipo</span></a></p>
   <div data-targetname="POPUP676906586">
-    <p class="H_Parrafo_de_Sub-Item">Se debe seleccionar Bienes, Servicios, Bienes de capital, E-Resguardo u Otros, según el uso al cual está destinado el talonario.</p>
+    <p class="H_Parrafo_de_Sub-Item">Se debe seleccionar Bienes, Servicios, Bienes de capital, E-Resguardo, E-ticket de cobranza, E-Factura de cobranza u Otros, según el uso al cual está destinado el talonario.</p>
     <p class="H_Parrafo_de_Sub-Item">La opción Bienes de capital, no puede seleccionarse si el tipo de comprobante es de liquidación de ventas.</p>
     <p class="H_Parrafo_de_Sub-Item">La opción Otros sólo está habilitada para los comprobantes de exportación.</p>
     <p class="H_Parrafo_de_Sub-Item">La opción E-Resguardo podrá seleccionarse para notas de crédito A de compras y notas de débito autónomas A de compras que requieran fiscalización electrónica de Uruguay. Recordemos que en los talonarios de tipo E-Resguardo sólo se permitirá el ingreso de comprobantes con ítems de tipo servicio impositivo o base imponible, y además ítems textos varios de tipo Nada.</p>
+    <p class="H_Parrafo_de_Sub-Item">Seleccionando fiscalización de Uruguay se podrán seleccionar los tipos: E-Ticket de cobranza y E-Factura de cobranza solo para clientes.<br/>
+      La categoría de IVA de los clientes para utilizar un talonario de tipo E-Factura de cobranza debe ser inscripto, no inscripto o monotributista. Caso contrario es necesario utilizar el E-Ticket de cobranza.<br/>
+      Los recibos fiscalizados no se pueden eliminar ni anular.<br/>
+      Los datos de la fiscalización se pueden observar en la consulta del comprobante recibo.<br/>
+       </p>
   </div>
   <p class="H_Sub-Item_con_imagen_negrita"><img alt="BASCSIMAG\Check.gif" border="0" height="24" src="../assets/images/BASCSIMAG/Check.gif" width="24"/> <a class="dropspot" data-rhwidget="DropSpot" data-target="POPUP676896127" href="#"><span data-open-text="true" data-skip-index="true">Contingencia</span><span data-close-text="true">Contingencia</span></a></p>
   <div data-targetname="POPUP676896127">
@@ -163,7 +168,8 @@
   </div>
   <p class="H_Sub-Item_con_imagen_negrita"><img alt="BASCSIMAG\Check.gif" border="0" height="24" src="../assets/images/BASCSIMAG/Check.gif" width="24"/> <a class="dropspot" data-rhwidget="DropSpot" data-target="drop-down3" href="#"><span data-open-text="true" data-skip-index="true">Exclusivo anticipos</span><span data-close-text="true">Exclusivo anticipos</span></a></p>
   <div class="droptext" data-targetname="drop-down3">
-    <p class="H_Parrafo_de_Sub-Item">En el caso que se active este campo, el talonario solo podrá tener como comprobantes habilitados facturas de venta o notas de crédito de devolución.<br/>Un talonario de anticipos puede fiscalizarse o no.<br/></p>
+    <p class="H_Parrafo_de_Sub-Item">En el caso que se active este campo, el talonario solo podrá tener como comprobantes habilitados facturas de venta o notas de crédito de devolución.<br/>
+      Un talonario de anticipos puede fiscalizarse o no.</p>
   </div>
   <p class="H_Sub-Item_con_imagen_negrita"><img alt="BASCSIMAG\campo_para_dato.gif" border="0" height="13" src="../assets/images/BASCSIMAG/campo_para_dato.gif" width="23"/> <a class="dropspot" data-rhwidget="DropSpot" data-target="POPUP676956920" href="#"><span data-open-text="true" data-skip-index="true">Subdiario</span><span data-close-text="true">Subdiario</span></a></p>
   <div data-targetname="POPUP676956920">
@@ -197,6 +203,11 @@
     <p class="H_Parrafo_de_Sub-Item">Código de una actividad secundaria de la empresa.</p>
     <p class="H_Parrafo_de_Sub-Item">Será utilizada al exportar los archivos de débitos fiscales y restitución de débitos fiscales, en la apertura de Otros Conceptos del libro de IVA (En el utilitario BCSIvaSimple).</p>
     <p class="H_Parrafo_de_Sub-Item">En caso que el talonario no tenga actividad indicada, se utilizará para los comprobantes del talonario, la actividad principal definida en la empresa.<br/></p>
+  </div>
+  <p class="H_Sub-Item_con_imagen_negrita"><img alt="BASCSIMAG\Check.gif" border="0" height="24" src="../assets/images/BASCSIMAG/Check.gif" width="24"/> <a class="dropspot" data-rhwidget="DropSpot" data-target="drop-down5" href="#"><span data-open-text="true" data-skip-index="true">Considerar exclusivamente actividad del talonario</span><span data-close-text="true">Considerar exclusivamente actividad del talonario</span></a></p>
+  <div class="droptext" data-targetname="drop-down5">
+    <p class="H_Parrafo_de_Sub-Item">En el caso que se active este campo, indica que se considera siempre la actividad del talonario, como única para reportar en la apertura de débito fiscal en el utilitario BCSIVASimple. </p>
+    <p class="H_Parrafo_de_Sub-Item">Caso contrario, se evaluará de acuerdo a lo definido en la solapa de Actividades de la Empresa.</p>
   </div>
   <p class="H_Sub-Item_con_imagen_negrita"><img alt="BASCSIMAG\campo_para_dato.gif" border="0" height="13" src="../assets/images/BASCSIMAG/campo_para_dato.gif" width="23"/><a class="dropspot" data-rhwidget="DropSpot" data-target="POPUP677140804" href="#"><span data-open-text="true" data-skip-index="true">Reintegro de  I.V.A. a turistas extranjeros</span><span data-close-text="true">Reintegro de  I.V.A. a turistas extranjeros</span></a></p>
   <div data-targetname="POPUP677140804">

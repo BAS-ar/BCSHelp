@@ -500,6 +500,30 @@
      Dato externo
     Indica el dato sinónimo que se asocia al código de entidad indicado en el dato interno.
   
+   Actividades
+  
+    En esta solapa se podrán indicar un atributo de ítems y/o un atributo de clientes y para éstos, valores de atributos que determinarán la actividad en la generación de archivos correspondientes a otros conceptos, para débitos fiscales y restitución de débitos fiscales, en el utilitario BCSIvaSimple.
+     Actividad
+    Código de la actividad principal de la empresa. 
+    Será utilizada al exportar los archivos de débitos fiscales y restitución de débitos fiscales, en la apertura de Otros Conceptos del libro de IVA (En el utilitario BCSIvaSimple).
+     Atributo de items
+    Si corresponde indicar un atributo de items para determinar diferentes actividades de acuerdo al valor del mismo.
+     Atributos de clientes
+    Si corresponde indicar un atributo de items para determinar diferentes actividades de acuerdo al valor del mismo.
+    
+    En la grila que se despliega a continucación completar los siguientes campos:
+     Valor atributo items
+    Se debe informar el valor del atributo
+     Descripción
+    Descripción que se despliega del atributo seleccionado con anterioridad
+     Valor atributo clientes
+    Se debe informar el valor del atributo
+     Descripción
+    Descripción que se despliega del atributo seleccionado con anterioridad
+     Actividad
+    Código de actividad asignada de acuerdo al atributo de item y al atributo de clientes definido en la linea.
+    La manera de evaluar cual es el código de actividad que corresponde tomar de acuerdo a la grilla  es el siguiente:- Si existe en la tabla valores para ambos atributos, se considera dicha actividad. - Si existe en la tabla valor solo para el atributo de ítem, se considera dicha actividad.- Si existe en la tabla valor solo para el atributo de cliente, se considera dicha actividad.- En caso de no existir ninguna combinación de valor de ítem y cliente aplicable, se considera lo que indique el talonario o la empresa.
+  
   
   
   
