@@ -3,17 +3,57 @@
     "title": "bienvenido",
     "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/bienvenido.htm",
     "pinned": false,
-    "time": "Dec 1, 4:42 PM"
+    "time": "Dec 16, 10:19 AM"
+  }, {
+    "title": "comprobantes_de_venta",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/comprobantes_de_venta.htm",
+    "pinned": false,
+    "time": "Dec 16, 10:19 AM"
+  }, {
+    "title": "tabla__Sinonimos_para_codigos_de_padrones",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/tabla__Sinonimos_para_codigos_de_padrones.htm",
+    "pinned": false,
+    "time": "Dec 16, 10:17 AM"
+  }, {
+    "title": "tabla__Padron_de_tasas",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/tabla__Padron_de_tasas.htm",
+    "pinned": false,
+    "time": "Dec 16, 10:15 AM"
+  }, {
+    "title": "tabla__Percepciones_provinciales",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/tabla__Percepciones_provinciales.htm",
+    "pinned": false,
+    "time": "Dec 16, 10:10 AM"
+  }, {
+    "title": "domicilios",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/domicilios.htm",
+    "pinned": false,
+    "time": "Dec 16, 10:08 AM"
+  }, {
+    "title": "grilla_Domicilios",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/grilla_Domicilios.htm",
+    "pinned": false,
+    "time": "Dec 16, 10:07 AM"
+  }, {
+    "title": "tabla__Clientes",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/tabla__Clientes.htm",
+    "pinned": false,
+    "time": "Dec 16, 10:06 AM"
+  }, {
+    "title": "tabla__Provincias",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/tabla__Provincias.htm",
+    "pinned": false,
+    "time": "Dec 16, 10:02 AM"
+  }, {
+    "title": "tabla__Talonarios",
+    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/tabla__Talonarios.htm",
+    "pinned": false,
+    "time": "Dec 15, 5:37 PM"
   }, {
     "title": "tabla__Usuarios",
     "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/tabla__Usuarios.htm",
     "pinned": false,
     "time": "Nov 4, 11:51 AM"
-  }, {
-    "title": "tabla__Talonarios",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/tabla__Talonarios.htm",
-    "pinned": false,
-    "time": "Nov 4, 11:41 AM"
   }, {
     "title": "parametros__Fiscalizacion_electronica",
     "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/parametros__Fiscalizacion_electronica.htm",
@@ -80,50 +120,10 @@
     "pinned": false,
     "time": "Nov 4, 10:51 AM"
   }, {
-    "title": "tabla__Clientes",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/tabla__Clientes.htm",
-    "pinned": false,
-    "time": "Nov 4, 10:49 AM"
-  }, {
     "title": "tabla__Empresas",
     "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/tabla__Empresas.htm",
     "pinned": false,
     "time": "Nov 4, 10:08 AM"
-  }, {
-    "title": "gestion_de_cupones",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/gestion_de_cupones.htm",
-    "pinned": false,
-    "time": "Oct 6, 2:59 PM"
-  }, {
-    "title": "listado__Mayores",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/listado__Mayores.htm",
-    "pinned": false,
-    "time": "Aug 31, 5:57 PM"
-  }, {
-    "title": "transferencias_entre_cajas",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/transferencias_entre_cajas.htm",
-    "pinned": false,
-    "time": "Aug 31, 2:29 PM"
-  }, {
-    "title": "tarjetas__Rechazo_de_cupones",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/tarjetas__Rechazo_de_cupones.htm",
-    "pinned": false,
-    "time": "Aug 31, 2:28 PM"
-  }, {
-    "title": "consulta_de_cheques",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/consulta_de_cheques.htm",
-    "pinned": false,
-    "time": "Aug 31, 2:19 PM"
-  }, {
-    "title": "tabla__Medios_de_pago",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/tabla__Medios_de_pago.htm",
-    "pinned": false,
-    "time": "Aug 31, 2:18 PM"
-  }, {
-    "title": "comprobantes_internos_de_caja",
-    "path": "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/contents/BASCSHTML/comprobantes_internos_de_caja.htm",
-    "pinned": false,
-    "time": "Aug 31, 2:17 PM"
   }],
   "generate.outputs": {
     "C:/Productos LES RH2022/Bascshelp_test/publish/presets/Test2.preset": {
@@ -165,7 +165,7 @@
     "C:/Productos LEN RH2022/BASCS/Proyectos/Proyecto/publish/presets/Responsive HTML.preset": {
       "exists": true,
       "path": "C:/Productos LEN RH2022/BASCS/Salidas/index.html",
-      "time": "2026-12-01T16:45:09-03:00",
+      "time": "2026-12-16T10:22:30-03:00",
       "logFile": "C:/Users/admin/AppData/Local/Temp/RHTMP/Responsive HTML.ehtml"
     }
   },
@@ -173,7 +173,7 @@
     "title": "Responsive HTML",
     "path": "C:/Users/admin/AppData/Local/Temp/RHTMP/Responsive HTML.ehtml",
     "pinned": false,
-    "time": "Jul 31, 3:17 PM"
+    "time": "Dec 16, 10:22 AM"
   }, {
     "title": "Retst12",
     "path": "C:/Users/admin/AppData/Local/Temp/RHTMP/Retst12.ehtml",
